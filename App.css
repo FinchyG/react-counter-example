@@ -1,0 +1,19 @@
+.inc_btn {
+  font-size: 2rem;
+  margin: 1rem;
+  padding: 0.5rem;
+  background-color: lightgreen;
+  border: 0.4rem solid darkgreen;
+  border-radius: 0.5rem;
+  color: darkgreen;
+}
+
+.dec_btn {
+  font-size: 2rem;
+  margin: 1rem;
+  padding: 0.5rem;
+  border: 0.4rem solid darkred;
+  background-color: pink;
+  border-radius: 0.5rem;
+  color: darkred;
+}
